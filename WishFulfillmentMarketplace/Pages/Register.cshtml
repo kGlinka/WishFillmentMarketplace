@@ -1,0 +1,10 @@
+﻿@page
+@model RegisterModel
+
+<h2>Rejestracja</h2>
+<form method="post">
+    <label>Login: <input asp-for="Username" /></label><br />
+    <label>Hasło: <input asp-for="Password" type="password" /></label><br />
+    <button type="submit">Zarejestruj</button>
+</form>
+<p>@Model.Message</p>

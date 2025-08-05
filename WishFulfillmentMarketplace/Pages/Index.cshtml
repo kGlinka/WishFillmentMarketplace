@@ -1,0 +1,6 @@
+﻿@page
+@inject IHttpContextAccessor Accessor
+@{
+    var name = Accessor.HttpContext?.Session.GetString("Username") ?? "Gościu";
+}
+<h2>Witaj, @name!</h2>

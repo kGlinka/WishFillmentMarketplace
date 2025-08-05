@@ -1,0 +1,40 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\puszk\\Desktop\\Projekty_git\\PracaIn\u017CynierskaTest\\WishFulfillmentMarketplace\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DA2FACFF-D35D-41AD-B886-F1E734700AAF}|WishFulfillmentMarketplace\\WishFulfillmentMarketplace.csproj|c:\\users\\puszk\\desktop\\projekty_git\\pracain\u017Cynierskatest\\wishfulfillmentmarketplace\\wishfulfillmentmarketplace\\wishfulfillmentmarketplace.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{DA2FACFF-D35D-41AD-B886-F1E734700AAF}|WishFulfillmentMarketplace\\WishFulfillmentMarketplace.csproj|solutionrelative:wishfulfillmentmarketplace\\wishfulfillmentmarketplace.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WishFulfillmentMarketplace",
+              "DocumentMoniker": "C:\\Users\\puszk\\Desktop\\Projekty_git\\PracaIn\u017CynierskaTest\\WishFulfillmentMarketplace\\WishFulfillmentMarketplace\\WishFulfillmentMarketplace.csproj",
+              "RelativeDocumentMoniker": "WishFulfillmentMarketplace\\WishFulfillmentMarketplace.csproj",
+              "ToolTip": "C:\\Users\\puszk\\Desktop\\Projekty_git\\PracaIn\u017CynierskaTest\\WishFulfillmentMarketplace\\WishFulfillmentMarketplace\\WishFulfillmentMarketplace.csproj",
+              "RelativeToolTip": "WishFulfillmentMarketplace\\WishFulfillmentMarketplace.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-05T22:44:51.458Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
